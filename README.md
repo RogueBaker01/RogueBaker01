@@ -1,67 +1,78 @@
-<h1 align="center">Hi, I'm Bernardo Nolasco</h1>
+<div align="center">
 
-<p align="center">
-  Software Engineering student at the <strong>Autonomous University of Querétaro (UAQ)</strong><br>
-  Building at the intersection of Computer Vision, Backend Engineering, and Edge Computing.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:30363D,100:FFFFFF&height=100&section=header" width="100%" />
+
+<a href="https://bernardonolasco.me">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=%3C+Bernardo+Nolasco+%2F%3E;%3C+Software+Engineering+Student+%2F%3E;%3C+Computer+Vision+%26+Backend+%2F%3E" alt="Bernardo Nolasco" />
+</a>
+
+<br/>
+
+<p>
+  <a href="https://bernardonolasco.me">
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/bernardonolasco">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://orcid.org/0009-0009-1507-7530">
+    <img src="https://img.shields.io/badge/ORCID-161B22?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://bernardonolasco.me">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/bernardonolasco">LinkedIn</a> ·
-  <a href="https://orcid.org/0009-0009-1507-7530">ORCID</a>
-</p>
+</div>
 
 ---
 
-### About Me
+## `// Tech Stack`
 
-- 7th-semester Software Engineering student (expected graduation 2027), GPA 9.3/10.
-- Focused on Computer Vision, backend systems, and edge AI deployments.
-- Production experience with **Azure** (FastAPI + PostgreSQL services) and **AWS**.
-- Published researcher — motion segmentation paper in *TeCEO* journal (UAQ Science Summer 2024).
-- Basketball player. Simracer. Strategy game enjoyer.
-
----
-
-### Technologies & Tools
-
-**AI & Computer Vision**<br>
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-
-**Backend & Mobile**<br>
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=flat&logo=react&logoColor=black)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-
-**Cloud & DevOps**<br>
-![Microsoft Azure](https://img.shields.io/badge/-Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="18%">Domain</th>
+      <th align="left" width="82%">Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>AI &amp; Computer Vision</b></td>
+      <td><img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB"/><img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C"/><img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00"/><img src="https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8"/></td>
+    </tr>
+    <tr>
+      <td><b>Backend &amp; Mobile</b></td>
+      <td><img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688"/><img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=336791"/><img src="https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB"/><img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00599C"/></td>
+    </tr>
+    <tr>
+      <td><b>Cloud &amp; DevOps</b></td>
+      <td><img src="https://img.shields.io/badge/Azure-0D1117?style=for-the-badge&logo=microsoftazure&logoColor=0078D4"/><img src="https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/><img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032"/></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
-### Featured Projects
+## `// Selected Work`
 
-- **[IRIS — Real-Time Visual Assistance System](https://github.com/RogueBaker01/fuzzy-enigma)**  
-  Visual aid for the visually impaired: Chest-mounted camera streaming to a **YOLOv8 + MiDaS** inference pipeline (CUDA FP16), achieving 17–25 FPS with pre-generated audio alerts. Built for **Hackathon Troyano 2026**.
+* **IRIS — Real-Time Visual Assistance System** — [`Repository`](https://github.com/RogueBaker01/fuzzy-enigma)  
+  Visual aid for the visually impaired (`YOLOv8`, `MiDaS`, `CUDA FP16`). Streams from a chest-mounted camera at 17–25 FPS with pre-generated audio alerts. Built for **Hackathon Troyano 2026**.
 
-- **[Task Key](https://github.com/RogueBaker01/TaskKey-Back1)**  
-  Parental control and gamification app with a **FastAPI + PostgreSQL** backend deployed on **Azure Web Apps** and a **React Native** mobile frontend.
+* **Task Key** — [`Repository`](https://github.com/RogueBaker01/TaskKey-Back1)  
+  Parental control and gamification app (`FastAPI`, `PostgreSQL`, `React Native`, `Azure Web Apps`).
 
-- **[Sharks from Space — NASA Space Apps Challenge 2025](https://github.com/RogueBaker01/BlueSentinel)**  
+* <img src="https://cdn.simpleicons.org/nasa/white" height="40" alt="NASA" /> **Sharks from Space — NASA Space Apps Challenge 2025** — [`Repository`](https://github.com/RogueBaker01/BlueSentinel)  
   Predictive model and mathematical framework for analyzing marine predator habitats using satellite oceanographic data.
 
-- **[Motion Segmentation via Clustering](https://github.com/RogueBaker01/expert-pancake)**  
-  Video motion segmentation using **DBSCAN** and **K-Means** clustering. Presented at UAQ Science Summer 2024 and published in the *TeCEO* journal — [doi:10.56913/teceo.6.12.119-128](https://teceo.slp.tecnm.mx/index.php/teceo/article/view/143).
+* **Motion Segmentation via Clustering** — [`Repository`](https://github.com/RogueBaker01/expert-pancake)  
+  Video motion segmentation using **DBSCAN** and **K-Means** clustering. Presented at UAQ Science Summer 2024.
 
 ---
 
-### Let's Connect
+## `// Research & Publications`
 
-- [bernardonolasco.me](https://bernardonolasco.me)
-- [LinkedIn](https://www.linkedin.com/in/bernardonolasco)
-- [ORCID](https://orcid.org/0009-0009-1507-7530)
+- **Motion Segmentation Paper — *TeCEO* Journal (UAQ Science Summer 2024)**  
+  Published research on video motion segmentation via clustering.  
+  <a href="https://teceo.slp.tecnm.mx/index.php/teceo/article/view/143"><b>doi:10.56913/teceo.6.12.119-128</b></a>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:30363D,100:FFFFFF&height=80&section=footer" width="100%" />
+</div>
